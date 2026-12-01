@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.232
+These two objects are outside the opening frame.
+
+2
+00:00:04.500 --> 00:00:07.467
+As the camera turns, watch where each one appears.
+
+3
+00:00:14.200 --> 00:00:17.716
+Here is the same camera move, seen through its geometry.
+
+4
+00:00:18.900 --> 00:00:24.388
+At one visible frame, we bind each reference image to its own projected box.
+
+5
+00:00:26.250 --> 00:00:30.615
+Keep the camera and the layout fixed. Exchange the two references.
+
+6
+00:00:31.500 --> 00:00:33.639
+Now their appearances trade places.
+
+7
+00:00:35.150 --> 00:00:40.042
+The same rule works for multiple objects. Each reference has its own anchor.
+
+8
+00:00:43.150 --> 00:00:46.511
+Watch the left side of the recorder as the camera turns.
+
+9
+00:00:48.250 --> 00:00:52.794
+Across the evaluation set, we use about one thirty-eighth as many appearance tokens.
